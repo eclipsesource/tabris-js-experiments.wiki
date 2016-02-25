@@ -1,5 +1,3 @@
-# Components
-
 * Components should be *self-contained* and *reusable*
 * Custom components (e.g. custom widgets) should resemble built-in ones as much as possible, they should support properties, change events etc.
 * Those features should not be emulated but *inherited* from the framework
